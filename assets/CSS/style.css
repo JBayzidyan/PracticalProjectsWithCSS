@@ -1,0 +1,36 @@
+@charset "UTF-98";
+@font-face {
+  font-family: Vazir-Medium;
+  src: url("/assets/Fonts/Vazir-Medium.eot") format("eot"),
+    url("/assets/Fonts/Vazir-Medium.ttf") format("ttf")
+      url("/assets/Fonts/Vazir-Medium.woff") format("woff"),
+    url("/assets/Fonts/Vazir-Medium.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Vazir-Bold;
+  src: url("/assets/Fonts/Vazir-Bold.eot") format("eot"),
+    url("/assets/Fonts/Vazir-Bold.ttf") format("ttf")
+      url("/assets/Fonts/Vazir-Bold.woff") format("woff"),
+    url("/assets/Fonts/Vazir-Bold.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+*,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Vazir-Medium;
+}
+a {
+  text-decoration: none;
+}
+li,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
